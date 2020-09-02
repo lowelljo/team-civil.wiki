@@ -4,4 +4,7 @@ Started journal and setup ZenHub in repo.
 ### 09/02/20 (.75 hours)
 Zoom meeting with group and Professor Lowenstein 
 
-### Total: 1.25 hours
+### 09/02/20 (1 hour)
+Research frameworks in different to use for maps
+
+### Total: 2.25 hours
