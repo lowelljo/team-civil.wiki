@@ -4,3 +4,7 @@
 9/2
 5:15-5:30 Zoom meeting: Carson and Josh.  Discussed project
 5:30 - 6:00 Zoom meeting: Carson, Josh, and Professor Lowenstein discussed project
+
+9/4 (1 Hour) Research Map and React
+
+9/8 (1 Hour) Team meeting to discuss scope of project, tools for project (web hosting, database etc). Decided sprint dates (9/8 to 9/18), and contacted liaison Professor Lowenstein to give an update.
