@@ -10,4 +10,7 @@ Research frameworks in different languages to use for maps
 ### 09/08/20 (0.75 hours)
 Zoom meeting with group
 
-### Total: 3 hours
+### 09/10/20 (0.50 hours)
+Attended Professor Lowenstein's class
+
+### Total: 3.5 hours
