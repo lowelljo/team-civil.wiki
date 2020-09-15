@@ -1,3 +1,5 @@
+
+
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
 
@@ -13,4 +15,10 @@ Zoom meeting with group
 ### 09/10/20 (0.50 hours)
 Attended Professor Lowenstein's class
 
-### Total: 3.5 hours
+### 09/15/20 (0.50 hours)
+Zoom meeting with Professor Engelsma and team
+
+### 09/15/20 (0.50 hours)
+Attended Professor Lowenstein's class
+
+## Total: 4.5 hours
