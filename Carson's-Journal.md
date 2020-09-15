@@ -18,7 +18,7 @@ Attended Professor Lowenstein's class
 ### 09/15/20 (0.50 hours)
 Zoom meeting with Professor Engelsma and team
 
-### 09/15/20 (0.50 hours)
+### 09/15/20 (1.5 hours)
 Attended Professor Lowenstein's class
 
-## Total: 4.5 hours
+## Total: 5.5 hours
