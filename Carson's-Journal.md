@@ -21,4 +21,13 @@ Zoom meeting with Professor Engelsma and team
 ### 09/15/20 (1.5 hours)
 Attended Professor Lowenstein's class
 
-## Total: 5.5 hours
+### 09/16/20 (.5 hours)
+Zoom meeting with group and Professor Lowenstein
+
+### 09/16/20 (.5 hours)
+Zoom meeting with group members
+
+### 09/16/20 (1.5 hours)
+Setup initial map in React app and researched rendering geo projections for map 
+
+## Total: 8 hours
