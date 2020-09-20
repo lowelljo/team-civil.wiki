@@ -6,3 +6,7 @@
 &nbsp;
 [<img src="https://github.com/lowelljo/team-civil/blob/master/wiki_assets/josh_journal.svg"/>](https://github.com/lowelljo/team-civil/wiki/Daily-Journal---Josh)
 
+# Deliverables
+- [Project Prospectus](https://github.com/lowelljo/team-civil/wiki/Project-Prospectus)
+- [Feasibility Study]()
+
