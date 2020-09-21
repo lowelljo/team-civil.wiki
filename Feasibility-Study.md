@@ -4,6 +4,9 @@ Josh Lowell<br>
 Carson Uecker-Herman<br>
 Olivia Vitali
 
+## Overview
+Our project is to create a user-friendly website to display information about free speech and journalism practices around the world.  We will showcase how countries compare to one another and provide a database with links to news articles.  Our client, Professor Lowenstein on behalf of GVSU's Communication department, will work with us through the semester.  Professor Lowenstein, his students and our team will work in tandem to showcase their findings.
+
 ## Languages
 The civil map will primarily be written using JavaScript. We will be using CSS to apply styling to our application.  Our databases will be created using NoSQL and queried with the same.
 
@@ -20,6 +23,8 @@ A library that will simplify working with MongoDB such as database validation an
 JavaScript testing tool
 ### [Cypress](https://www.cypress.io/)
 End to end automation testing framework that will test frontend components
+### [Free Speech Map Project Google Document] (https://docs.google.com/document/d/1rlVz0qA3Y5uA1M2NE4VMaA7Qjmle89PnH6Xma4aDp_g/edit/)
+To keep centralize our data, our team has elected to use Google Documents along with Google Drive to store non-technical project information.  This technology works well with our team and our client as a reference for our work.  Google's spreadsheet management system will be used to collect data for our database.  We choose it because some information was already stored in that format.  Students from the other class may add data to our database with the same technology.
 ## Code Organization
 ### Website Layout
 Initial Website structure shown below.  Our Home Page will be our landing page and an About Us page will explain the project and give some background.  A database (compiled largely by hand with help from Professor Lowenstein's students) shall provide information about countries.
@@ -36,15 +41,15 @@ Our GitHub repository will contain 6 different branches
 ![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/git.png)
 
 #### <ins>High-level Branches</ins>
-- **gh_pages:** deployed version of code (live).  Heroku pulls from this branch.
-- **Master:** most up to date and stable code.  Is not live.  Can submit pull request to GH Page 
-- **Test:** identical to master but receives local repo pull requests. This will make it easier to merge code between local branches
+- **gh_pages:** Deployed version of code (live).  Heroku pulls from this branch.
+- **Master:** Most up to date and stable code.  Is not live.  Can submit pull request to GH Page 
+- **Test:** Identical to master but receives local repo pull requests. This will make it easier to merge code between local branches
 #### <ins>Low-level Branches (local)</ins>
 - Carson
 - Josh
 - Olivia
 
-Pull requests move from local branch to test branch.  Once each request has been verified by other group members, then a pull request is submitted to the master branch.  Code reviews required to push to master branch (will review this at next sprint if needed).  Live code is stored on GH-Pages.  Updates move one way from the master to the GH-Pages branches unless GH-Pages current version breaks and cannot be recovered from a previous stash.
+Developers may submit pull requests from their local branch to the github test branch.  Once each commit has been verified by a different group member, a pull request is submitted to the master branch.  A peer review of code is required to push from the test branch to the master branch.  Live code is stored on GH-Pages.  Unless GH-Pages requires recovery, code only moves from master branch to GH-Pages.
 ### ZenHub
 We will be using ZenHub to help plan our sprints and for project management 
 ![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/zenhub.png)
@@ -73,25 +78,31 @@ Our web application will be hosted using Heroku and is linked to our GitHub repo
 ## Development 
 We will be developing on our own local branches and push to the test branch after each feature is completed. After each feature has been tested and verified by group members, it will be pushed to master and deployed to GH Pages. For each milestone sprint, we will deploy a production-ready instance of our application to Heroku. 
 ## Environment
-We will be using different OS and different IDE’s, but will try to remain as consistent with how we code by testing each other's work. Since the code is going to be written in JS, NoSQL, and CSS, we will be able to write and test code given the differences in our environments.
+We will be using different OS and different IDE’s, but will try to remain as consistent with how we code by testing each other's work. Since the code is going to be written in JS, NoSQL, and CSS, we will be able to write and test code given the differences in our environments.  As our product is a website, different browsers will be tested.
 ## Non-Trivial Requirements
 **Problem:** Transfer of code to the next group
 **Solution:** Will create a project-specific email address and connect it to a GitHub account.  The login information will be passed to the professor and the next team.  Our company contact's email will be listed as a recovery email.
 
 **Problem:** Displaying information
-**Solution:**  Models on a geographical map will list key information pulled from the database.
+**Solution:**  Models on a geographical map will list key information pulled from the database.  Text box below map will update based on what user selects for easier reading.
 
 **Problem:** Flexibility of Database with search
 **Solution:** Manually tag the article for relevant topics.  Provide different sorting methods to search with the database (for example, based on country).  
 
 **Problem: **Testing
-**Solution:** As code is written, it shall be tested in the same sprint or immediately the following sprint.  The code shall be initially tested by its creator.  The code must be tested by a different developer.  A record of testing shall be logged.
+**Solution:** As code is written, it shall be tested in the same sprint or the next sprint.  Code shall be initially tested by its creator.  Code must be tested by a different developer for quality assurance.  A record of testing shall be logged.
 
 **Problem:** Accessibility
 **Solution:** Research and conform to ADA requirements for persons with disabilities.  Provide easy navigation tools.  If time permits, include a text-to-speech reader.
 
+**Problem**: Map Scaling
+**Solution**: Break the geographical map into smaller sections and display only that portion of the map.  Another option is to offer a text list-version so a user can search by country name instead of location.
+
+
 ### Division of Labor
-Tasks shall be created and distributed during the first meeting in a sprint.  As no one person specializes in any one topic and the project does not require many different technologies, we have elected that every developer works in every area as needed.  Duplication of skills aids in testing. All code must be tested by another team member as well as given pre-emptive tests by the developer.  Both front and back end code must be tested.  Tests must be documented.
+Tasks shall be created and distributed during the first meeting in a sprint .  As no one person specializes in any one topic and the project does not require many different technologies, we have elected that every developer works in every area as needed.  Duplication of skills aids in testing.
+    All code must be tested by another team member as well as given pre-emptive tests by the developer.  Both front and back end code must be tested.  Tests must be documented.
+
 
 ## Sprint Plan
 ### Sprint 1
@@ -109,6 +120,7 @@ Tasks shall be created and distributed during the first meeting in a sprint.  As
 - Reporter without Borders Chart
 - Reporter without Borders Map
 - Fake news laws with external articles
+- Test Code from Previous week
 ### Sprint 4
 - Testing with Jest
 - Testing with Cypress
