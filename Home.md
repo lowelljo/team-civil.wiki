@@ -8,5 +8,6 @@
 
 # Deliverables
 - [Project Prospectus](https://github.com/lowelljo/team-civil/wiki/Project-Prospectus)
-- [Feasibility Study](https://github.com/lowelljo/team-civil/wiki/Feasibility-Study)
+- [Feasibility Study Report](https://docs.google.com/document/d/1LjzcysXL1eCbhJEJYbSawPYCzmooP056BUW8yxl5s5o/edit?usp=sharing)
+- [Feasibility Study Presentation](https://docs.google.com/presentation/d/1YkTW4OSSeYWTYsHJcIJ75J5j42Tf_qnfs7RQq85A1tM/edit?usp=sharing)
 
