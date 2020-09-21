@@ -23,7 +23,7 @@ A library that will simplify working with MongoDB such as database validation an
 JavaScript testing tool
 ### [Cypress](https://www.cypress.io/)
 End to end automation testing framework that will test frontend components
-### [Free Speech Map Project Google Document] (https://docs.google.com/document/d/1rlVz0qA3Y5uA1M2NE4VMaA7Qjmle89PnH6Xma4aDp_g/edit/)
+### [Free Speech Map Project Google Document](https://docs.google.com/document/d/1rlVz0qA3Y5uA1M2NE4VMaA7Qjmle89PnH6Xma4aDp_g/edit/)
 To keep centralize our data, our team has elected to use Google Documents along with Google Drive to store non-technical project information.  This technology works well with our team and our client as a reference for our work.  Google's spreadsheet management system will be used to collect data for our database.  We choose it because some information was already stored in that format.  Students from the other class may add data to our database with the same technology.
 ## Code Organization
 ### Website Layout
