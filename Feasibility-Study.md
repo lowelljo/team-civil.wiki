@@ -1,8 +1,7 @@
 # Global Civil Map
-
-
-Josh Lowell
-Carson Uecker-Herman
+![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/map.svg)
+Josh Lowell<br>
+Carson Uecker-Herman<br>
 Olivia Vitali
 
 ## Languages
@@ -23,10 +22,18 @@ JavaScript testing tool
 End to end automation testing framework that will test frontend components
 ## Code Organization
 ### Website Layout
-Further development of website shall expand as communication with our professional contact continues.  Initial Website structure shown below.  Our Home Page will be our landing page and an About Us page will explain the project and give some background.
+Initial Website structure shown below.  Our Home Page will be our landing page and an About Us page will explain the project and give some background.  A database (compiled largely by hand with help from Professor Lowenstein's students) shall provide information about countries.
+
 ![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/website_layout.png)
 
+Desired but not required features of site included below.  If possible, we'd like to add another webpage with more maps to narrow the focus of the clients' research.  Until our client has more information on what the project will focus on, we will table this idea.  Additionally, creating a user interface to search through our Database on a separate page would be a nice feature.  If time permits, we will include this.
+
+![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/website_layout2.png)
+
 ### Version Control
+
+![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/git.png)
+
 Our GitHub repository will contain 6 different branches
 #### <ins>High-level Branches</ins>
 - **gh_pages:** deployed version of code (live).  Heroku pulls from this branch.
@@ -56,6 +63,9 @@ Issues that have been tested and are error/bug-free for the current sprint
 #### <ins>Closed</ins>
 Issues that are completed, error, and bug-free that are from previous sprints
 ## Database
+
+![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/db.png)
+
 We will be using MongoDB because it works seamlessly with Heroku. It was chosen because the NoSQL will offer a lot of flexibility for integrating with React and data coercion. MongoDB has a free tier that we will comfortably fall within, but as data grows in the future upgrading to a paid tier is an option.  We anticipate low traffic for our target audience. Heroku account will be a dummy account that can be passed to the next capstone group.  Recovery email linked is Professor Lowenstein's professional account.  If the login information is lost and cannot be recovered via recovery email, another Heroku account can be created and connected to a clone 
 of the repository.
 ## System Organization
