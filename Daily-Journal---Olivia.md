@@ -24,3 +24,5 @@
 9/18 (1 hour) React tutorial, clone and explore repo.  Add aboutUs page.
 
 9/19 (1 Hour) Work on about us page.
+
+9/20 (5 Hours) 1 hour set up repo and npm start/react tool check with Carson.  (4 hours) Compile feasibility report.
