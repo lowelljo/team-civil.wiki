@@ -31,10 +31,10 @@ Desired but not required features of site included below.  If possible, we'd lik
 ![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/website_layout2.png)
 
 ### Version Control
+Our GitHub repository will contain 6 different branches
 
 ![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/git.png)
 
-Our GitHub repository will contain 6 different branches
 #### <ins>High-level Branches</ins>
 - **gh_pages:** deployed version of code (live).  Heroku pulls from this branch.
 - **Master:** most up to date and stable code.  Is not live.  Can submit pull request to GH Page 
