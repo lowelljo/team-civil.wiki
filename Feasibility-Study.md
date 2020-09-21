@@ -9,19 +9,23 @@ Olivia Vitali
 The civil map will primarily be written using JavaScript. We will be using CSS to apply styling to our application.  Our databases will be created using NoSQL and queried with the same.
 
 ## Frameworks/libraries/APIs
-### React
+### [React](https://reactjs.org/)
 Will be used to create the frontend portion of the application. React will allow our application to be easily scalable which is important for long term. 
-### React-Simple-Maps
+### [React-Simple-Maps](https://www.react-simple-maps.io/)
 We are going to use React Simple Maps to create the interactive maps that will show the categorical data. This framework will make it easier to create custom maps to tailor the data that we want to show.
-### ExpressJS
+### [ExpressJS](https://expressjs.com/)
 Will be used for the backend portion of the application. Express will allow us to create routing and create MongoDB schemas to set up our database.
-### Mongoose
+### [Mongoose](https://mongoosejs.com/)
 A library that will simplify working with MongoDB such as database validation and business logic. Mongooses approach is creating schemas to model data.
-### Jest
+### [Jest](https://jestjs.io/)
 JavaScript testing tool
-### Cypress
+### [Cypress](https://www.cypress.io/)
 End to end automation testing framework that will test frontend components
 ## Code Organization
+### Website Layout
+Further development of website shall expand as communication with our professional contact continues.  Initial Website structure shown below.  Our Home Page will be our landing page and an About Us page will explain the project and give some background.
+![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/website_layout.png)
+
 ### Version Control
 Our GitHub repository will contain 6 different branches
 #### <ins>High-level Branches</ins>
@@ -36,6 +40,7 @@ Our GitHub repository will contain 6 different branches
 Pull requests move from local branch to test branch.  Once each request has been verified by other group members, then a pull request is submitted to the master branch.  Code reviews required to push to master branch (will review this at next sprint if needed).  Live code is stored on GH-Pages.  Updates move one way from the master to the GH-Pages branches unless GH-Pages current version breaks and cannot be recovered from a previous stash.
 ### ZenHub
 We will be using ZenHub to help plan our sprints and for project management 
+![](https://github.com/lowelljo/team-civil/blob/master/wiki_assets/feasibility/zenhub.png)
 #### <ins>New Issues</ins>
 Issues that are created but no part of the current milestone
 #### <ins>Icebox</ins>
