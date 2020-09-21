@@ -85,24 +85,36 @@ Tasks shall be created and distributed during the first meeting in a sprint.  As
 - Setup ExpressJS Server
 - Create MongoDB
 - Create Heroku Account
-## Sprint 2
+### Sprint 2
 - Integrate MongoDB with ExpressJS via Mongoose
 - Insert data into database
 - Freedom of Speech Map
 - Test Code from Previous week
-## Sprint 3
+### Sprint 3
 - Reporter without Borders Chart
 - Reporter without Borders Map
 - Fake news laws with external articles
-## Sprint 4
+### Sprint 4
 - Testing with Jest
 - Testing with Cypress
 - Test Code from Previous week
-## Sprint 5
+### Sprint 5
 - Finalize documentation
 - Test Code from Previous week
-## Sprint 6
+### Sprint 6
 - Presentation
+
+## Team Work Policies 
+Sprints shall last 2 weeks.  Once per sprint, our team will communicate with Professor Lowenstein about our progress and plan on a less technical level.  Feedback and corrections can be added at this time.  We will host weekly meetings for just Team Civil members, once at the start of the sprint and once mid-sprint.  
+
+Division of work will be decided during our start-of-sprint meeting.  Primary communication will happen over Slack (with Discord for voice calls).
+
+Mid-sprint meetings will discuss workload balance among team members and readjustments made if needed. Technical questions can be addressed at this time.
+
+Slack-primary text channel
+Zoom-meeting with Professor Lowenstein
+Discord-primary voice call for team meetings
+Email-primary text method for contact with Professor Lowenstein
 
 
 
