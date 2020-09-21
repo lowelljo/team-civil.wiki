@@ -30,4 +30,10 @@ Zoom meeting with group members
 ### 09/16/20 (1.5 hours)
 Setup initial map in React app and researched rendering geo projections for map 
 
-## Total: 8 hours
+### 09/20/20 (1 hour)
+Researched and tested out React Router for project
+
+### 09/20/20 (4 hours)
+Worked on feasibility report 
+
+## Total: 13 hours
