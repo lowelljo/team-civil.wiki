@@ -14,4 +14,4 @@ Zoom meeting with team and Professor Lowenstein
 Researched methods of hosting and frameworks to pair with hosting
 ## 9/20 (3.5 hours)
 Completed the feasibility document and presentation.
-# Total: 5.5 hours
+# Total: 9 hours
