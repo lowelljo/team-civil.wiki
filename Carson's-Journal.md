@@ -36,4 +36,7 @@ Researched and tested out React Router for project
 ### 09/20/20 (4 hours)
 Worked on feasibility report 
 
-## Total: 13 hours
+### 09/23/20 (3 hours)
+Setup mongoDB, ExpressJS, and mongoose. 
+
+## Total: 16 hours
