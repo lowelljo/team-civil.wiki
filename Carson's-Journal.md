@@ -45,4 +45,7 @@ MERN tutorial on YouTube.
 ### 09/28/20 (2 hours)
 Redux tutorial
 
-## Total: 22.5 hours
+### 09/29/20 (0.5 hours)
+Joined Prof. Kelly Lowenstein's class
+
+## Total: 23 hours
