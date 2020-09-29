@@ -39,4 +39,10 @@ Worked on feasibility report
 ### 09/23/20 (3 hours)
 Setup mongoDB, ExpressJS, and mongoose. 
 
-## Total: 16 hours
+### 09/26/20 (4.5 hours)
+MERN tutorial on YouTube.
+
+### 09/28/20 (2 hours)
+Redux tutorial
+
+## Total: 22.5 hours
