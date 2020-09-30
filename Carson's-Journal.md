@@ -48,4 +48,7 @@ Redux tutorial
 ### 09/29/20 (0.5 hours)
 Joined Prof. Kelly Lowenstein's class
 
-## Total: 23 hours
+### 09/29/20 (7 hours)
+Created a CMS with CRUD operations for adding to database. Added redux for managing state across app. Added react-router for transitioning to different pages. Connected backend ExpressJS to frontend React app.
+
+## Total: 30 hours
