@@ -14,4 +14,6 @@ Zoom meeting with team and Professor Lowenstein
 Researched methods of hosting and frameworks to pair with hosting
 ## 9/20 (4 hours)
 Completed the feasibility document and presentation.
-# Total: 9.5 hours
+## 10/3 (2 hours)
+Meeting with group and initiated deployment with Heroku and GitHub
+# Total: 11.5 hours
