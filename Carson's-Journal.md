@@ -1,4 +1,5 @@
 
+## Total: 39 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -63,4 +64,4 @@ Meeting with group. Explaining how code is structured and how it functions. Disc
 ### 10/04/20 (2 hours)
 After more research and troubleshooting, finally got app deployed to Heroku. Made notes for future deployments.
 
-## Total: 39 hours
+
