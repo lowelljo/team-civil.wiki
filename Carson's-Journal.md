@@ -51,4 +51,16 @@ Joined Prof. Kelly Lowenstein's class
 ### 09/29/20 (7 hours)
 Created a CMS with CRUD operations for adding to database. Added redux for managing state across app. Added react-router for transitioning to different pages. Connected backend ExpressJS to frontend React app.
 
-## Total: 30 hours
+### 10/01/20 (1.5 hours)
+Updated form for submitting data to mongo to reflect new changes in data structure. Condensed UI into sections.
+
+### 10/03/20 (2.5 hours)
+Several iterations of deploying to Heroku. Some passed builds passed while others did not, ultimately app isn't loading. Researched what might be causing issues.
+
+### 10/03/20 (3 hours)
+Meeting with group. Explaining how code is structured and how it functions. Discussed next steps for what needs to be done.
+
+### 10/04/20 (2 hours)
+After more research and troubleshooting, finally got app deployed to Heroku. Made notes for future deployments.
+
+## Total: 39 hours
