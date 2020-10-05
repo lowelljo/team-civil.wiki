@@ -38,7 +38,7 @@ Josh thought that the points assigned to each ticket were too low and needed som
 Olivia does not understand how to estimate her output or work with zenhub to plan and meet goals.  Throwing time at the problems is not the same thing as following a plan.
 
 
-## Update of Burn Down Chart
+## Update of Burndown Chart
 
 <img width="75%" src="https://drive.google.com/uc?export=view&id=1qL_umQxF1JDfsyZGM6F7GDnPpgHenLA5" />
 
