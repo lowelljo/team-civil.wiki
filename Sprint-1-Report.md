@@ -40,7 +40,7 @@ Olivia does not understand how to estimate her output or work with zenhub to pla
 
 ## Update of Burndown Chart
 
-<img width="75%" src="https://drive.google.com/uc?export=view&id=1qL_umQxF1JDfsyZGM6F7GDnPpgHenLA5" />
+<img src="https://drive.google.com/uc?export=view&id=1qL_umQxF1JDfsyZGM6F7GDnPpgHenLA5" />
 
 Team Civil was not as close to the ideal projection as it would like to have been. One thing that might cause some discrepancies in the reporting is not closing the issues as soon as they are complete. We made the mistake of placing the finished issues under the “done” column. The issues were not moved to the “closed” column until October 4th. In the chart above, burn pipelines were added to more closely reflect our work, however it is not an accurate representation. In subsequent sprints we will focus on closing our issues when they are completed.
 
