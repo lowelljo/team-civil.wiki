@@ -48,7 +48,7 @@ Team Civil was not as close to the ideal projection as it would like to have bee
 
 ## Teamwork Reflections
 
-For Carson, the communication between team members is going well. In terms of improvement for the future it might be helpful to break some of the sprint issues into smaller ones. Assigning those smaller issues to team members might add some clarity on what is being worked on vs what needs to be worked on vs who is working on what.
+For Carson, the communication between team members is going well. In terms of improvement for the future it might be helpful to break some of the sprint issues into smaller ones. Assigning the smaller-sized issues to team members might add some clarity on what is being worked on vs what needs to be worked on vs who is working on what.
 
 Josh has noticed that there is a lot of communication and that is propelling the project forward. The biggest area of improvement would be his own work ethic and time towards the project. If he can step it up, the project should be a success with relative ease.
 
