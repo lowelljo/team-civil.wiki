@@ -15,9 +15,9 @@
 
 9/12 (1 Hours) React tutorial
 
-9/15 (1 hour) Drop in on Professor Lowenstein's class lecture
+9/15 (1 hour) Drop in on Professor Kelly Lowenstein's class lecture
 
-9/16 (1 hour) Install homebrew.  Meeting with Professor Lowenstein and Team Civil.  Meeting with Team Civil.
+9/16 (1 hour) Install homebrew.  Meeting with Professor Kelly Lowenstein and Team Civil.  Meeting with Team Civil.
 
 9/17 Follow up about GV site hosting.  IP Waiver.
 
@@ -26,3 +26,19 @@
 9/19 (1 Hour) Work on about us page.
 
 9/20 (5 Hours) 1 hour set up repo and npm start/react tool check with Carson.  (4 hours) Compile feasibility report.
+
+9/23 (4 Hours) React development (3 hours).  Prepare for presentation, group meeting.
+
+9/24 (1 Hours) attend Professor Kelly Lowenstein's lecture.
+
+9/25 (2 Hours) JavaScript React tutorial
+
+9/27 (1 Hour) Code project
+
+9/28 (2 Hours) intall Material UI, submit PR to GH-pages
+
+9/29 (1 Hour) - meet with Professor Kelly Lowenstein's class and go over the lecture.
+
+9/30 (1 Hour) Team meeting.
+
+10/3 (3 Hours) Team meeting.  Work with Carson on code.
