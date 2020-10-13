@@ -42,3 +42,15 @@
 9/30 (1 Hour) Team meeting.
 
 10/3 (3 Hours) Team meeting.  Work with Carson on code.
+
+10/5 (3 hours) React app tutorial
+
+10/6 (1 Hours) React dropdown Nav tutorial.  MongoDB research
+
+10/7 (1 Hour) Group Meeting.  Added dynamic button to NavBar.  Broke repo on local machine.  Recreating now.
+
+10/11 (1 Hour) set up meeting with Prof L on Thursday.  Javascrip research on arrow function and asynch programming
+
+10/12 (1 hour) react Javascript learning.  Connecting searchbar from tutorial to searchbar in program
+
+10/13 (2 Hours) Broke repo again.  Deleted and re-cloned.  Attempting to integrate searchbar into NavBar.
