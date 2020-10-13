@@ -47,7 +47,7 @@
 
 10/5 (3 hours) React app tutorial
 
-10/6 (1 Hours) React dropdown Nav tutorial.  MongoDB research
+10/6 (1 Hours) React dropdown Nav tutorial.  MongoDB research.  Set up account for MongoDB.
 
 10/7 (1 Hour) Group Meeting.  Added dynamic button to NavBar.  Broke repo on local machine.  Recreating now.
 
@@ -56,3 +56,5 @@
 10/12 (1 hour) react Javascript learning.  Connecting searchbar from tutorial to searchbar in program
 
 10/13 (2 Hours) Broke repo again.  Deleted and re-cloned.  Attempting to integrate searchbar into NavBar. Figured out how to add header tags to wiki.
+
+10/15 (1 Hours) Meet with Professor Kelly Lowenstein's class to show progress.
