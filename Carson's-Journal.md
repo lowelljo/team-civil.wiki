@@ -1,5 +1,5 @@
 
-## Total: 45 hours
+## Total: 53 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -72,5 +72,12 @@ Researched authentication methods for backend
 
 ### 10/07/20 (3 hours)
 Group meeting and code discussion 
+
+### 10/11/20 (3 hours)
+Implemented Google auth, created user schema for Mongo, and authentication routes in Express
+
+## 10/12/20 (5 hours)
+Debugged and researched why Google auth wasn't working. Updated admin dashboard
+
 
 
