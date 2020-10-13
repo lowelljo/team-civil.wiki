@@ -55,4 +55,4 @@
 
 10/12 (1 hour) react Javascript learning.  Connecting searchbar from tutorial to searchbar in program
 
-10/13 (2 Hours) Broke repo again.  Deleted and re-cloned.  Attempting to integrate searchbar into NavBar.
+10/13 (2 Hours) Broke repo again.  Deleted and re-cloned.  Attempting to integrate searchbar into NavBar. Figured out how to add header tags to wiki.
