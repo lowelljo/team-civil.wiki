@@ -1,4 +1,4 @@
-<h1> Total hours: 38</h1>
+<h1> Total hours: 40</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
@@ -56,5 +56,7 @@
 10/12 (1 hour) react Javascript learning.  Connecting searchbar from tutorial to searchbar in program
 
 10/13 (2 Hours) Broke repo again.  Deleted and re-cloned.  Attempting to integrate searchbar into NavBar. Figured out how to add header tags to wiki.
+
+10/14 (2 hours) Team meeting.  work on Header, onChange() and autocomplete option for search
 
 10/15 (1 Hours) Meet with Professor Kelly Lowenstein's class to show progress.
