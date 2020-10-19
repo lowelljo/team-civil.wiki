@@ -16,4 +16,12 @@ Researched methods of hosting and frameworks to pair with hosting
 Completed the feasibility document and presentation.
 ## 10/3 (2 hours)
 Meeting with group and initiated deployment with Heroku and GitHub
-# Total: 11.5 hours
+## 10/7 (2 hours)
+Meeting with group and added countries to database
+## 10/14 (2 hours)
+Meeting with group and added countries. Started to look at edit functionality
+## 10/15 (1 hour)
+Met with Professor Kelly Lowenstein's class
+## 10/18 (2.5 hours)
+Worked on sprint report and about us page.
+# Total: 19 hours
