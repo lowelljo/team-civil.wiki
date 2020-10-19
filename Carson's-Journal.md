@@ -1,5 +1,5 @@
 
-## Total: 53 hours
+## Total: 62 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -76,8 +76,14 @@ Group meeting and code discussion
 ### 10/11/20 (3 hours)
 Implemented Google auth, created user schema for Mongo, and authentication routes in Express
 
-## 10/12/20 (5 hours)
+### 10/12/20 (5 hours)
 Debugged and researched why Google auth wasn't working. Updated admin dashboard
+
+### 10/14/20 (6 hours)
+Refactored admin dashboard to simplify menu with actions. Separated a few components into smaller files.
+
+### 10/17/20 (3 hours)
+Changed modal for adding information to a form that is embedded into the page, allows for better cohesion. Started editing feature of data - almost complete but needs some debugging before operational.
 
 
 
