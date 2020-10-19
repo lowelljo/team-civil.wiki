@@ -11,6 +11,6 @@
 - [Feasibility Study Report](https://docs.google.com/document/d/1LjzcysXL1eCbhJEJYbSawPYCzmooP056BUW8yxl5s5o/edit?usp=sharing)
 - [Feasibility Study Presentation](https://docs.google.com/presentation/d/1YkTW4OSSeYWTYsHJcIJ75J5j42Tf_qnfs7RQq85A1tM/edit?usp=sharing)
 - [Sprint 1 Report](https://github.com/lowelljo/team-civil/wiki/Sprint-1-Report)
-- [Feasibility Study Presentation](https://docs.google.com/presentation/d/1kIom8Q-9VesSgBIkMcQNDD1HPSuR89S01Flbxeg1vDk/edit?usp=sharing)
+- [Sprint 2 Presentation](https://docs.google.com/presentation/d/1kIom8Q-9VesSgBIkMcQNDD1HPSuR89S01Flbxeg1vDk/edit?usp=sharing)
 
 
