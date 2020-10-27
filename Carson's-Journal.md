@@ -1,5 +1,5 @@
 
-## Total: 62 hours
+## Total: 67 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -85,5 +85,7 @@ Refactored admin dashboard to simplify menu with actions. Separated a few compon
 ### 10/17/20 (3 hours)
 Changed modal for adding information to a form that is embedded into the page, allows for better cohesion. Started editing feature of data - almost complete but needs some debugging before operational.
 
+### 10/25/20 (5 hours)
+Completed the editing feature within the admin dashboard. Fixed an issue with the world map not displaying correctly in certain browsers
 
 
