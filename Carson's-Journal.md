@@ -1,5 +1,5 @@
 
-## Total: 67 hours
+## Total: 71 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -87,5 +87,8 @@ Changed modal for adding information to a form that is embedded into the page, a
 
 ### 10/25/20 (5 hours)
 Completed the editing feature within the admin dashboard. Fixed an issue with the world map not displaying correctly in certain browsers
+
+### 10/27/20 (4 hours)
+Reporters without borders rank list with color range. Minor UI changes. Researched possible API and integration to streamline entering country data.
 
 
