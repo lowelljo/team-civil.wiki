@@ -1,5 +1,5 @@
 
-## Total: 71 hours
+## Total: 76 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -91,4 +91,14 @@ Completed the editing feature within the admin dashboard. Fixed an issue with th
 ### 10/27/20 (4 hours)
 Reporters without borders rank list with color range. Minor UI changes. Researched possible API and integration to streamline entering country data.
 
+### 10/29/20 (0.5 hours)
+Meeting with Civil Discourse Class.
 
+### 10/30/20 (0.5 hours)
+Meeting with Josh to discuss code.
+
+### 10/31/20 (3 hours)
+Researched and tested other map frameworks to use that might be easier to use.
+
+### 11/01/20 (1 hour)
+Setup report doc, created a new release, updated ZenHub backlog.
