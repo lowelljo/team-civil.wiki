@@ -1,4 +1,4 @@
-<h1> Total hours: 40</h1>
+<h1> Total hours: 47</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
@@ -60,3 +60,11 @@
 10/14 (2 hours) Team meeting.  work on Header, onChange() and autocomplete option for search
 
 10/15 (1 Hours) Meet with Professor Kelly Lowenstein's class to show progress.
+
+10/26 (2 hours) Navigation bar
+
+10/27 (2 hours) Country Text Box
+
+10/28 ( 1 hour) discuss project with Professor Englesma
+
+10/28 (1 hour) meet Professor Kelley Lowenstein with Joshua Lowell and Padnos Civil Discourse board progress
