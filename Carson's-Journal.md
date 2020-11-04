@@ -1,5 +1,5 @@
 
-## Total: 76 hours
+## Total: 80 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -102,3 +102,6 @@ Researched and tested other map frameworks to use that might be easier to use.
 
 ### 11/01/20 (1 hour)
 Setup report doc, created a new release, updated ZenHub backlog.
+
+### 11/03/20 (4 hours)
+Started search functionality and testing. 
