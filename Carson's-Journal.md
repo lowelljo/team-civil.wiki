@@ -1,5 +1,5 @@
 
-## Total: 80 hours
+## Total: 82 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -105,3 +105,6 @@ Setup report doc, created a new release, updated ZenHub backlog.
 
 ### 11/03/20 (4 hours)
 Started search functionality and testing. 
+
+### 11/04/20 (2 hours)
+Search functionality complete.
