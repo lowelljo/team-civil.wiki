@@ -24,4 +24,20 @@ Meeting with group and added countries. Started to look at edit functionality
 Met with Professor Kelly Lowenstein's class
 ## 10/18 (2.5 hours)
 Worked on sprint report and about us page.
-# Total: 19 hours
+## 10/28 (2 hours)
+Practiced JS and HTML and met with CD board with Olivia
+## 10/29 (2 hours)
+Practiced JS and REACT
+## 10/30 (1 hour)
+Researched database management and met with Carson
+## 7/1 (1 hour)
+Worked on sprint report and continued researching the database
+## 7/6 (1 hour)
+Worked on adding fields to countries
+## 7/7 (1 hour)
+Worked on adding fields to countries
+## 7/8 (1 hour)
+Worked on adding fields to countries
+## 7/10 (.5 hours)
+Pushed changes to GitHub
+# Total: 28.5 hours
