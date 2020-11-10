@@ -68,3 +68,9 @@
 10/28 ( 1 hour) discuss project with Professor Englesma
 
 10/28 (1 hour) meet Professor Kelley Lowenstein with Joshua Lowell and Padnos Civil Discourse board progress
+
+11/4 (1 hours) meet with Professor Englesma
+
+11/8 (2 hours) HTML tutorial
+
+11/9 (3 hours) HTML tutorial
