@@ -1,4 +1,4 @@
-<h1> Total hours: 47</h1>
+<h1> Total hours: 48</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
@@ -74,3 +74,5 @@
 11/8 (2 hours) HTML tutorial
 
 11/9 (3 hours) HTML tutorial
+
+11/13 (1 hours) Javascript- codecademy
