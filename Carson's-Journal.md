@@ -1,5 +1,5 @@
 
-## Total: 82 hours
+## Total: 94 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -108,3 +108,18 @@ Started search functionality and testing.
 
 ### 11/04/20 (2 hours)
 Search functionality complete.
+
+### 11/08/20 (3 hours)
+Started converting country from to Material UI to match rest of app
+
+### 11/10/20 (2 hours) 
+Started country info for search results
+
+### 11/14/20 (1 hour)
+Added dashboard page in admin panel
+
+### 11/14/20 (3 hours)
+Enter some of the countries into the database
+
+### 11/15/20 (3 hours)
+Modified country search result page
