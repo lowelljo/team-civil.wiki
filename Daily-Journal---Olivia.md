@@ -1,4 +1,4 @@
-<h1> Total hours: 50</h1>
+<h1> Total hours: 50.5</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
@@ -80,3 +80,5 @@
 11/13 (1 hours) Javascript- codecademy
 
 11/15 (1 hour) JavaScript tutorial -codecademy
+       (0.5 hour) Work with Carson on repo via discord
+
