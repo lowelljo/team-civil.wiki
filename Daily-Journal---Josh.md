@@ -30,14 +30,20 @@ Practiced JS and HTML and met with CD board with Olivia
 Practiced JS and REACT
 ## 10/30 (1 hour)
 Researched database management and met with Carson
-## 7/1 (1 hour)
+## 11/1 (1 hour)
 Worked on sprint report and continued researching the database
-## 7/6 (1 hour)
+## 11/6 (1 hour)
 Worked on adding fields to countries
-## 7/7 (1 hour)
+## 11/7 (1 hour)
 Worked on adding fields to countries
-## 7/8 (1 hour)
+## 11/8 (1 hour)
 Worked on adding fields to countries
-## 7/10 (.5 hours)
+## 11/10 (.5 hours)
 Pushed changes to GitHub
-# Total: 28.5 hours
+## 11/13 (1 hour)
+Met with Professor Engelsma and worked on map
+## 11/15 (1.5 hours)
+Worked on sprint report and adding color to map with tooltips
+## 11/17 (1 hour)
+Met with Professor Kelly Lowenstein's class 
+# Total: 31 hours
