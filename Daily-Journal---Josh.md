@@ -46,4 +46,4 @@ Met with Professor Engelsma and worked on map
 Worked on sprint report and adding color to map with tooltips
 ## 11/17 (1 hour)
 Met with Professor Kelly Lowenstein's class 
-# Total: 31 hours
+# Total: 32 hours
