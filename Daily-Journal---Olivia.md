@@ -82,3 +82,7 @@
 11/15 (1 hour) JavaScript tutorial -codecademy
        (0.5 hour) Work with Carson on repo via discord
 
+11/17 (2 hours) Struggle with React to incorporate persistent sidebar
+      (0.5 hours) Show progress to Prof. KL and class
+
+
