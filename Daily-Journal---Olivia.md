@@ -1,4 +1,4 @@
-<h1> Total hours: 50.5</h1>
+<h1> Total hours: 53</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
