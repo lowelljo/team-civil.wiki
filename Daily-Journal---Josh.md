@@ -46,4 +46,6 @@ Met with Professor Engelsma and worked on map
 Worked on sprint report and adding color to map with tooltips
 ## 11/17 (1 hour)
 Met with Professor Kelly Lowenstein's class 
-# Total: 32 hours
+## 11/19 (3 hours)
+JS, HTML and REACT practice
+# Total: 35 hours
