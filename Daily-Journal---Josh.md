@@ -48,4 +48,8 @@ Worked on sprint report and adding color to map with tooltips
 Met with Professor Kelly Lowenstein's class 
 ## 11/19 (3 hours)
 JS, HTML and REACT practice
-# Total: 35 hours
+## 11/23 (1 hour)
+React Simple Maps research with MUI color table
+## 11/24 (3 hours)
+Met with Professor Kelly Lowenstein and class and worked on map layers
+# Total: 39 hours
