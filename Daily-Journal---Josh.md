@@ -52,4 +52,10 @@ JS, HTML and REACT practice
 React Simple Maps research with MUI color table
 ## 11/24 (3 hours)
 Met with Professor Kelly Lowenstein and class and worked on map layers
-# Total: 39 hours
+## 11/26 (.5 hours)
+MongoDB research
+## 11/27 (1 hour)
+Trying to get MUI colors to mix with the simple maps color
+## 11/28 (1 hour)
+Adding countries into the database
+# Total: 41.5 hours
