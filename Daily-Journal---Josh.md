@@ -56,6 +56,6 @@ Met with Professor Kelly Lowenstein and class and worked on map layers
 MongoDB research
 ## 11/27 (1 hour)
 Trying to get MUI colors to mix with the simple maps color
-## 11/28 (1 hour)
+## 11/29 (1 hour)
 Adding countries into the database
 # Total: 41.5 hours
