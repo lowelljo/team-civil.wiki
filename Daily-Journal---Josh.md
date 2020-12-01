@@ -60,4 +60,4 @@ Trying to get MUI colors to mix with the simple maps color
 Adding countries into the database turned into debugging
 ## 11/30 (2 hours)
 More debugging and added poverty section and zoom
-# Total: 41.5 hours
+# Total: 43.5 hours
