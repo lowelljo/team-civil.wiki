@@ -60,4 +60,6 @@ Trying to get MUI colors to mix with the simple maps color
 Adding countries into the database turned into debugging
 ## 11/30 (2 hours)
 More debugging and added poverty section and zoom
-# Total: 43.5 hours
+## 12/01 (2 hours)
+More debugging and REACT Component tutorials with props, child review
+# Total: 45.5 hours
