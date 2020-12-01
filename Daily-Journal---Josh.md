@@ -57,5 +57,7 @@ MongoDB research
 ## 11/27 (1 hour)
 Trying to get MUI colors to mix with the simple maps color
 ## 11/29 (1 hour)
-Adding countries into the database
+Adding countries into the database turned into debugging
+## 11/30 (2 hours)
+More debugging and added poverty section and zoom
 # Total: 41.5 hours
