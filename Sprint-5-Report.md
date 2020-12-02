@@ -42,6 +42,8 @@ Olivia continues to work asymmetrically on goals, not completing one before atte
 
 ## Update Of Burndown Chart
 
+<img src="https://drive.google.com/uc?export=view&id=1D7MbXgwxWz74CPETyHczjnGGh3524KsF" />
+
 According to our velocity chart we complete on average 21 points per sprint. During this sprint we projected 35 points and completed 21 of those points. That is to say the work completed correlates with our average velocity. As shown in the burndown chart we completed a couple of things right off the bat and the remainder of the work was in progress until the end of the sprint. Perhaps we were a bit ambitious with our projections from the last sprint.
 
 
