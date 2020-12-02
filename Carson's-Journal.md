@@ -1,5 +1,5 @@
 
-## Total: 102 hours
+## Total: 108 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -132,3 +132,6 @@ Resolved issue with saving newly add information to the global state
 
 ### 12/01/20 (3 hours)
 Updated search bar to have auto-complete and added more information search result page
+
+### 12/02/20 (6 hours)
+Researched, implemented, and debugged on using a new map framework that will fit our project needs better.
