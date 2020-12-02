@@ -1,5 +1,5 @@
 
-## Total: 94 hours
+## Total: 102 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -123,3 +123,12 @@ Enter some of the countries into the database
 
 ### 11/15/20 (3 hours)
 Modified country search result page
+
+### 11/31/20 (3 hours)
+Debugged issue with saving incorrectly to database
+
+### 12/01/20 (2 hours)
+Resolved issue with saving newly add information to the global state
+
+### 12/01/20 (3 hours)
+Updated search bar to have auto-complete and added more information search result page
