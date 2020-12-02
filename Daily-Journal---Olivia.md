@@ -1,4 +1,4 @@
-<h1> Total hours: 55</h1>
+<h1> Total hours: 57</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
@@ -86,4 +86,6 @@
       (0.5 hours) Show progress to Prof. KL and class
 
 11/18 (2 hours) Broke repo.  Attempted to merge from master into OliviaBranch.  Compilation errors and reversal of progress.  Unsure how to correct.
+
+11/18 (2 hours) Worked with Jemima (outside team) to go over JavaScript code.
 
