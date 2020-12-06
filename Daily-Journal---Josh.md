@@ -62,4 +62,8 @@ Adding countries into the database turned into debugging
 More debugging and added poverty section and zoom
 ## 12/01 (2 hours)
 More debugging and REACT Component tutorials with props, child review
-# Total: 45.5 hours
+## 12/05 (1 hour)
+Research on new map and tool tip
+## 12/06 (2 hours)
+Attempted country adding, turned into mild editing and debugging issues on machine with Node
+# Total: 48.5 hours
