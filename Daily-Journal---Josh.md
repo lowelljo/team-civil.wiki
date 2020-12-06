@@ -64,6 +64,6 @@ More debugging and added poverty section and zoom
 More debugging and REACT Component tutorials with props, child review
 ## 12/05 (1 hour)
 Research on new map and tool tip
-## 12/06 (2 hours)
-Attempted country adding, turned into mild editing and debugging issues on machine with Node
-# Total: 48.5 hours
+## 12/06 (3.5 hours)
+Attempted country adding, turned into mild editing and debugging issues on machine with Node. Met with Carson and Olivia about future deadlines
+# Total: 50 hours
