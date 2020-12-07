@@ -1,4 +1,4 @@
-<h1> Total hours: 57</h1>
+<h1> Total hours: 62.5</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
@@ -89,3 +89,12 @@
 
 11/18 (2 hours) Worked with Jemima (outside team) to go over JavaScript code.
 
+11/30 (2 hours) JavaScript tutorial-codecademy
+
+12/1 (1 hour) React tutorial
+
+12/3 (1 hour) React tutorial
+
+12/6 (0.5 hours) check in with team.  Update wiki.  Write abstract.
+
+12/7 (1 hour) React tutorial
