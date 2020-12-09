@@ -68,4 +68,8 @@ Research on new map and tool tip
 Attempted country adding, turned into mild editing and debugging issues on machine with Node. Met with Carson and Olivia about future deadlines
 ## 12/06 (2 hours)
 More debugging and research on CSV usage for MongoDB
-# Total: 52 hours
+## 12/07 (3 hours)
+Started to edit CSV files for importing(on hold waiting for Prof KL to change the spreadsheet), met with Professor Kelly Lowenstein and group to discuss the final week, more debugging with no success
+## 12/08 (2 hours)
+More debugging with no results, created poster slides
+# Total: 57 hours
