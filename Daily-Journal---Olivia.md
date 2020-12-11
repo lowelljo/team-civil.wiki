@@ -1,4 +1,4 @@
-<h1> Total hours: 62.5</h1>
+<h1> Total hours: 64</h1>
 
 9/1
 6:00 - 6:15 Set up ZenHub
@@ -98,3 +98,7 @@
 12/6 (0.5 hours) check in with team.  Update wiki.  Write abstract.
 
 12/7 (1 hour) React tutorial
+
+12/8 (1 hour) Work with Professor Kelly Lowenstein and Carson to demo project to class and finalize project.
+
+12/11 (0.5 hours) Meet with team to work on project.
