@@ -78,4 +78,4 @@ FINALLY fixed the issue with help from Carson, did more research on CSV importin
 Met with IDS 350 and Professor Kelly Lowenstein, started on a button import for a CSV file
 ## 12/11 (2 hours)
 Met with Carson and decided to change the way I attempted the csv Upload. Changing the base of the countries to accommodate the final version of the map information
-# Total: 61.5 hours
+# Total: 63.5 hours
