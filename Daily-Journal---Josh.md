@@ -76,6 +76,6 @@ More debugging with no results, created poster slides
 FINALLY fixed the issue with help from Carson, did more research on CSV importing within react app, does not seem easy
 ## 12/10 (2.5 hours)
 Met with IDS 350 and Professor Kelly Lowenstein, started on a button import for a CSV file
-## 12/11 (2 hours)
-Met with Carson and decided to change the way I attempted the csv Upload. Changing the base of the countries to accommodate the final version of the map information
-# Total: 63.5 hours
+## 12/11 (6 hours)
+Met with Carson and decided to change the way I attempted the csv Upload. Changing the base of the countries to accommodate the final version of the map information. Recorded the lightning talk and continued refactoring of the database and front end application
+# Total: 67.5 hours
