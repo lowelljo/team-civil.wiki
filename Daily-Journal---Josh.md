@@ -72,4 +72,10 @@ More debugging and research on CSV usage for MongoDB
 Started to edit CSV files for importing(on hold waiting for Prof KL to change the spreadsheet), met with Professor Kelly Lowenstein and group to discuss the final week, more debugging with no success
 ## 12/08 (2 hours)
 More debugging with no results, created poster slides
-# Total: 57 hours
+## 12/09 (2 hours)
+FINALLY fixed the issue with help from Carson, did more research on CSV importing within react app, does not seem easy
+## 12/10 (2.5 hours)
+Met with IDS 350 and Professor Kelly Lowenstein, started on a button import for a CSV file
+## 12/11 (2 hours)
+Met with Carson and decided to change the way I attempted the csv Upload. Changing the base of the countries to accommodate the final version of the map information
+# Total: 61.5 hours
