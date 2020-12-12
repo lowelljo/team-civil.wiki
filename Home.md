@@ -18,3 +18,4 @@
 - [Sprint 5 Report](https://github.com/lowelljo/team-civil/wiki/Sprint-5-Report) 
 - [Project Abstract](https://drive.google.com/file/d/1kG_mYjmva3-fVeyrc5_TQBkK8BPSfrLv/view?usp=sharing)
 - [Poster Slides](https://docs.google.com/presentation/d/1BBYo_23YBEi2d59gXR5ai7qdfh7iQZlPE4dvudwa8Xg/edit?usp=sharing)
+- [Lightning Talk](https://drive.google.com/file/d/1dRMxjeUmoREx5kC-RNraT0g37lTmKRG5/view?usp=sharing)
