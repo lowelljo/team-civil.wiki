@@ -1,5 +1,5 @@
 
-## Total: 108 hours
+## Total: 116.5 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -135,3 +135,15 @@ Updated search bar to have auto-complete and added more information search resul
 
 ### 12/02/20 (6 hours)
 Researched, implemented, and debugged on using a new map framework that will fit our project needs better.
+
+### 12/09/20 (1 hour)
+Tested out importing CSV file into MongoDB
+
+### 12/11/20 (3 hours)
+Made adjustments to code to reflect new changes in MongoDB
+
+### 12/11/20 (1.5 hours)
+Created color scale based on what the Civil Discourse Class choice, added code to render proper color to map. 
+
+### 12/13/20 (3 hours)
+Debugged, researched, and fixed an error with map layer rendering before all data is received and parsed.
