@@ -78,6 +78,10 @@ FINALLY fixed the issue with help from Carson, did more research on CSV importin
 Met with IDS 350 and Professor Kelly Lowenstein, started on a button import for a CSV file
 ## 12/11 (6 hours)
 Met with Carson and decided to change the way I attempted the csv Upload. Changing the base of the countries to accommodate the final version of the map information. Recorded the lightning talk and continued refactoring of the database and front end application
-## 12/12 (1.5 Hours)
+## 12/12 (1.5 hours)
 Tried to parse through the CSV, didn’t work as expected, did some JS practice along side to try and figure it out
-# Total: 69 hours
+## 12/13 (2.5 hours)
+Met with Professor Kelly Lowenstein and discussed the final results, did more work on CSV and added some changes that Prof. KL requested
+## 12/14 (1.5 hours)
+Added some different changes and found papa parse for the csv uploading
+# Total: 73 hours
