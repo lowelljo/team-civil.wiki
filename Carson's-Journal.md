@@ -1,5 +1,5 @@
 
-## Total: 116.5 hours
+## Total: 126.5 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -147,3 +147,12 @@ Created color scale based on what the Civil Discourse Class choice, added code t
 
 ### 12/13/20 (3 hours)
 Debugged, researched, and fixed an error with map layer rendering before all data is received and parsed.
+
+### 12/14/20 (2 hours)
+Created legend for map
+
+### 12/15/20 (5 hours)
+Changed map source and added labels on top of each country. Updated the map legend to use ranking rather than rating. 
+
+### 12/15/20 (3 hours)
+Code clean up and optimizations for loading the map faster.
