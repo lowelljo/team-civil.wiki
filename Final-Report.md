@@ -11,7 +11,7 @@ Throughout the semester, our team met with our coordinator, Professor Kelly Lowe
 ## Map
 The map is a combination of packages that tie the whole thing together. The package Leaflet allows us to display target information on each clickable country. This gives a less specific amount of information, but gives the most valuable information on each country. The package MapBox uses OpenStreetMap to give us a very detailed map that looks very professional. 
 The main attraction of the map is the colored nature of the countries. This is based on a color scheme that the IDS 350 class picked out, and used the Civil Discourse Ranking that the class created to base the coloring. The legend in the bottom shows the color scheme in terms of the country ranking. Overall the map shows where each country stands on the civil discourse scale. 
-[[images/map]]
+![Image of Map](https://pasteboard.co/JFfsxXJ.png)
 ## Areas of Technical Growth
 ***
 
