@@ -84,4 +84,6 @@ Tried to parse through the CSV, didn’t work as expected, did some JS practice 
 Met with Professor Kelly Lowenstein and discussed the final results, did more work on CSV and added some changes that Prof. KL requested
 ## 12/14 (1.5 hours)
 Added some different changes and found papa parse for the csv uploading
-# Total: 73 hours
+## 12/15 (3 hours)
+Worked on the CSV changes, may leave that for next group. Finished the map touches and worked on the final paper
+# Total: 76 hours
