@@ -1,26 +1,26 @@
-#Abstract
+# Abstract
 ***
 
-#Introduction
+# Introduction
 ***
 
-#Civil Discourse Map
+# Civil Discourse Map
 ***
 
-##Areas of Technical Growth
+## Areas of Technical Growth
 ***
 
-###Carson
+### Carson
 
-###Josh
+### Josh
 
 Learning from reading documentation and having Carson take me through project steps, I have learned a lot more about the back end of web applications. I previously had no experience working with a database, and working with MongoDB and mongoose has greatly helped my knowledge. Having full stack development experience will help my future success.
 
 Working together as a team has been a good experience, learning how SAFe functions and having to write the reports ourselves has been helpful to learn the processes behind the Agile way of programming. I am thankful to have learned new processes from my teammates and have worked together to finish a great, full stack project.
 
-###Olivia
+### Olivia
 
-#Software Engineering Code of Ethics and Professional Practice
+# Software Engineering Code of Ethics and Professional Practice
 
 In the project prospectus, we followed the [ACM Code of Ethics and Professional Conduct](https://www.acm.org/code-of-ethics)
 ## Principle 1: GENERAL ETHICAL PRINCIPLES
@@ -61,8 +61,8 @@ _3.7 Recognize and take special care of systems that become integrated into the 
 
 This map is unique and may end up reaching a very wide audience, so the framework created was strong and well defined.
 
-#Teamwork Reflection
+# Teamwork Reflection
 ***
 
-#Conclusion
+# Conclusion
 ***
