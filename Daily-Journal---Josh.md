@@ -86,4 +86,6 @@ Met with Professor Kelly Lowenstein and discussed the final results, did more wo
 Added some different changes and found papa parse for the csv uploading
 ## 12/15 (3 hours)
 Worked on the CSV changes, may leave that for next group. Finished the map touches and worked on the final paper
-# Total: 76 hours
+## 12/16 (2 hours)
+Finished final report, added last minute changes to about us page.
+# Total: 78 hours
