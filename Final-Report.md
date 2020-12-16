@@ -11,11 +11,43 @@ Throughout the semester, our team met with our coordinator, Professor Kelly Lowe
 ## Map
 The map is a combination of packages that tie the whole thing together. The package Leaflet allows us to display target information on each clickable country. This gives a less specific amount of information, but gives the most valuable information on each country. The package MapBox uses OpenStreetMap to give us a very detailed map that looks very professional. 
 The main attraction of the map is the colored nature of the countries. This is based on a color scheme that the IDS 350 class picked out, and used the Civil Discourse Ranking that the class created to base the coloring. The legend in the bottom shows the color scheme in terms of the country ranking. Overall the map shows where each country stands on the civil discourse scale. 
-![Image of Map](https://pasteboard.co/JFfsxXJ.png)
+![Image of Map](https://github.com/lowelljo/team-civil/blob/master/images/map.png?raw=true)
+_Figure 1. Image of Map_
+
+## Search
+The search allows for users to quickly find the country they are looking for. All of the countries have been added into the search bar and automatically suggests countries that fit the input from the user. This search bar is our navigation to the country page that holds more specific data.
+![Image of Search](https://github.com/lowelljo/team-civil/blob/master/images/search.png?raw=true)
+_Figure 2. Image of Search_
+
+## Country Page
+The country page holds all of the current country data currently available. This includes the population, Reporters without Borders ranking and rating, internet access percent and ranking, online censorship level and ranking, millennium declaration, and finally the Civil Discourse ranking and rating. These draw from the database and show based on previously requested styling.
+![Image of Country Page](https://github.com/lowelljo/team-civil/blob/master/images/country.png?raw=true)
+_Figure 3. Image of Country Page_
+
+## Admin
+The admin dashboard allows developers and other authorized users to easily add, edit, delete country information. The dashboard is secured and requires an authorized login. Within the admin portal there are several actions you can perform.
+
+The dashboard shows information at a high level. This includes how many countries are in the database as well how many authorized users there are. There is a placeholder section for analytics about the application that will be implemented during the next semester project. 
+![Image of Admin Dashboard](https://github.com/lowelljo/team-civil/blob/master/images/dashboard.png?raw=true)
+_Figure 4. Image of Admin Dashboard_
+
+The country table shows all the information in the database. Each categorical section is colored coded for easy viewing. The table supports scrolling up and down, as well as side to side. On each row you can edit the information for a particular country. 
+![Image of Admin Database](https://github.com/lowelljo/team-civil/blob/master/images/database.png?raw=true)
+_Figure 5. Image of Admin Database]
+
+The form allows a user to add or edit an individual country in the database. There is preliminary code for adding a csv directly to the database to streamline the importing process. 
+![Image of Adding Country](https://github.com/lowelljo/team-civil/blob/master/images/add.png?raw=true)
+_Figure 6. Image of Adding Country_
+
+## MongoDB
+All of the data for each country is stored and hosted in a MongoDB. MongoDB is very flexible and allows us to store different types of data on the fly. One of the reasons for choosing Mongo was the flexibility and ease of use especially for the long term. We connect Mongo to the backend of our application and store information locally when the application loads. The local copy is used for performance to reduce the number of network calls.
+
+
 ## Areas of Technical Growth
 ***
 
 ### Carson
+At the beginning of the semester I wanted to grow in the areas of using ExpressJS and node as the backend, as well as combining the backend server to the frontend React application. As this project is coming to a close I have learned a lot about how ExpressJS, Node, and React all work together. I enjoyed working with these technologies and frameworks. It has been exciting to see how the project has developed over the course of this semester.
 
 ### Josh
 
@@ -24,6 +56,7 @@ Learning from reading documentation and having Carson take me through project st
 Working together as a team has been a good experience, learning how SAFe functions and having to write the reports ourselves has been helpful to learn the processes behind the Agile way of programming. I am thankful to have learned new processes from my teammates and have worked together to finish a great, full stack project.
 
 ### Olivia
+Transitioning from no web development experience to some web development has been a tremendous challenge.  While grateful for the experience, it has confirmed my intentions to focus on backend development.  Translating our coordinator's vision into actionable code was a new experience for me.  I believe that a more conservative approach is necessary for estimating my abilities.  There is much to do and much to learn.  Moving forward, I want to find a place in the professional world that will challenge me as directly as this project.  I enjoyed learning the unknowns of the coding universe and the connections between software and real world problems.
 
 # Software Engineering Code of Ethics and Professional Practice
 
@@ -68,6 +101,13 @@ This map is unique and may end up reaching a very wide audience, so the framewor
 
 # Teamwork Reflection
 ***
+### Carson
+
+### Josh
+I think that our teamwork throughout this project never faltered. We all would remain available to help if asked and would meet when we ran into issues. I do think that meeting more often would have helped, but the turnout of the project was high quality, thanks to the ability to work together. I am very thankful to have had these teammates on this project, they made it easy to work and learn together.
+
+### Olivia
 
 # Conclusion
 ***
+Our time working on the Civil Discourse Map tested our skills, knowledge, and fortitude.  Unexpected challenges arose but were managed with the support of team members and those in the community invested in the project's success.  The final product is not only beautiful but a good launching point for future groups.  The experience taught us about not only coding but civil discourse as well.
