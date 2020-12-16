@@ -1,12 +1,17 @@
 # Abstract
 ***
+With the sponsorship and support of the Padnos/Sarosik Civil Discourse Program, our team created an interactive web application to allow users explore and interact with information related to the research done by a sister class at GVSU.  The application focuses on freedom of speech, news laws, misinformation, and the general quality of information among different countries.  The application's intuitive user interface shows a world map, search features, and models for each country.  After this semester, the application and related database will pass to a new semester's capstone group.
 
 # Introduction
 ***
+Throughout the semester, our team met with our coordinator, Professor Kelly Lowenstein to discuss the scope of the project as well as changes needed during the website's development.  We defined the needs based on work done on a bi-weekly basis.  An agile method of production was adopted to better accommodate this.
 
 # Civil Discourse Map
 ***
-
+## Map
+The map is a combination of packages that tie the whole thing together. The package Leaflet allows us to display target information on each clickable country. This gives a less specific amount of information, but gives the most valuable information on each country. The package MapBox uses OpenStreetMap to give us a very detailed map that looks very professional. 
+The main attraction of the map is the colored nature of the countries. This is based on a color scheme that the IDS 350 class picked out, and used the Civil Discourse Ranking that the class created to base the coloring. The legend in the bottom shows the color scheme in terms of the country ranking. Overall the map shows where each country stands on the civil discourse scale. 
+[[images/map]]
 ## Areas of Technical Growth
 ***
 
