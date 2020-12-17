@@ -1,5 +1,5 @@
 
-## Total: 126.5 hours
+## Total: 130.5 hours
 
 ### 09/01/20 (0.5 hours)
 Started journal and setup ZenHub in repo.
@@ -156,3 +156,9 @@ Changed map source and added labels on top of each country. Updated the map lege
 
 ### 12/15/20 (3 hours)
 Code clean up and optimizations for loading the map faster.
+
+### 12/16/20 (1 hour)
+Presentation
+
+### 12/16/20 (3 hours)
+Report, video, small code edit.
