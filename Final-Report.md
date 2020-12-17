@@ -1,15 +1,18 @@
 # Abstract
 ***
-With the sponsorship and support of the Padnos/Sarosik Civil Discourse Program, our team created an interactive web application to allow users explore and interact with information related to the research done by a sister class at GVSU.  The application focuses on freedom of speech, news laws, misinformation, and the general quality of information among different countries.  The application's intuitive user interface shows a world map, search features, and models for each country.  After this semester, the application and related database will pass to a new semester's capstone group.
+Our project is a web application that embodies an interactive map to showcase the current civil discourse rank of each country. The application focuses on the following civil factors: freedom of speech, news laws, internet access, millennium declaration inclusion, misinformation, and the general quality of information among different countries. Those factors are computed together into a score that we call the civil discourse rating. This score is used to compare countries on a global scale. An intuitive user interface shows a world map, search features, and models for each country. The way of combining all the key information into one easily digestible rank is unique to our project and the world. Currently, there is no other project like ours. Our goal is to create a foundation that will be expanded upon in subsequent semesters. After this semester, the application and related database will pass to a new semester's capstone group.
 
 # Introduction
 ***
-Throughout the semester, our team met with our coordinator, Professor Kelly Lowenstein to discuss the scope of the project as well as changes needed during the website's development.  We defined the needs based on work done on a bi-weekly basis.  An agile method of production was adopted to better accommodate this.
+Throughout the semester, our team met with our coordinator, Professor Kelly Lowenstein to discuss the scope of the project as well as changes needed during the project's development.  We defined the needs based on work done on a bi-weekly basis.  An agile method of production was adopted to better accommodate this.
+
+During the project life cycle we narrowed our scope to creating just one map that would display the civil discourse rank. As opposed to creating a separate map for each individual category. The civil discourse score was designed by the IDS 350 class and Professor Kelly Lowenstein. This method was preferred as it was much easier to categorize the countries in terms of how well they contribute to civil discourses.
 
 # Civil Discourse Map
 ***
 ## Map
 The map is a combination of packages that tie the whole thing together. The package Leaflet allows us to display target information on each clickable country. This gives a less specific amount of information, but gives the most valuable information on each country. The package MapBox uses OpenStreetMap to give us a very detailed map that looks very professional. 
+
 The main attraction of the map is the colored nature of the countries. This is based on a color scheme that the IDS 350 class picked out, and used the Civil Discourse Ranking that the class created to base the coloring. The legend in the bottom shows the color scheme in terms of the country ranking. Overall the map shows where each country stands on the civil discourse scale. 
 ![Image of Map](https://github.com/lowelljo/team-civil/blob/master/images/map.png?raw=true)
 _Figure 1. Image of Map_
@@ -102,12 +105,24 @@ This map is unique and may end up reaching a very wide audience, so the framewor
 # Teamwork Reflection
 ***
 ### Carson
+I am proud of the work our team has accomplished this semester. Our communication as whole has always been consistent. Each member was always willing to meet to discuss the project details and to join the Civil Discourse Class to learn more about the data we worked with. Any issues that arose were easily solved over slack or discord. I also agree with Josh, that as a group we could have benefited from meeting on a more regular basis.  Maybe setting up a weekly session at the same time each week.
 
 ### Josh
 I think that our teamwork throughout this project never faltered. We all would remain available to help if asked and would meet when we ran into issues. I do think that meeting more often would have helped, but the turnout of the project was high quality, thanks to the ability to work together. I am very thankful to have had these teammates on this project, they made it easy to work and learn together.
 
 ### Olivia
+Thank you to all my team members for your efforts, support, and patience.  The project has not been easy and knowing there were peers ready and willing to help made all the difference. Weekly meetings could be used to improve the communication between members during the sprints as well as a centralization of information.  Instead of relying on a google document, we could have centered our project in github. If the project had a longer life cycle, reworking communication would be feasible.  Overall, I am satisfied with our end result.
 
 # Conclusion
 ***
-Our time working on the Civil Discourse Map tested our skills, knowledge, and fortitude.  Unexpected challenges arose but were managed with the support of team members and those in the community invested in the project's success.  The final product is not only beautiful but a good launching point for future groups.  The experience taught us about not only coding but civil discourse as well.
+Our time working on the Civil Discourse Map tested our skills, knowledge, and fortitude.  Unexpected challenges arose but were managed with the support of team members and those in the community invested in the project's success.  
+
+### Challenges
+One of the major challenges that we faced was having incomplete data from the Civil Discourse class until the near end of the project. As the semester progressed more data became available to us. The civil discourse class created a civil discourse rating that consisted of several variables. Some of those variables were not available for every country, that ultimately led to some countries not being entered into our database. Another challenge was the map framework we chose did not have a lot of documentation for the latest release or for implementing it within React. This led to a lot of research, time, and trial-and-error on our part.
+
+### Future
+Our application is just the beginning to something that will continue to expand and grow. We have created a good foundation of usable data that is displayed nicely. Future groups will be able to take our data and expand it to fit other needs and categories. One thing that has been discussed with Professor Kelly-Lowenstein is adding a web scraper to collect relevant fake-news articles for countries. The web scraper would be able to skim and categorize articles worldwide and display them along with the country ranking. The possibilities for expanding this project is endless, as the information is not static. 
+
+Code does not exist in isolation.  Integrating code within the framework of a larger project created a sense of community, importance, and tangibility sometimes lacking from the isolated field of computer science.  Without this experience, we may never have engaged in civil discourse on a professional level.  The final product is not only beautiful but a good launching point for future groups.  
+
+The Computer Science curriculum at Grand Valley does not include how to deploy applications or how to make your applications production ready. This is something that is important to know as we begin publishing our works and preparing to enter the workforce. Incorporating this knowledge into one of the undergraduate computer science courses will be beneficial for all students. 
